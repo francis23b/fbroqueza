@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import './Form.css'
 import resumePdf from '../assets/image/fbroqueza-resume.pdf'
-import francisResume from '../resume/resume_francis.pdf'
+import francisResume from '../resume/fbroqueza.pdf'
 
 function Form() {
   const dialogRef = useRef(null)
