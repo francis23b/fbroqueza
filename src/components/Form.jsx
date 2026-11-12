@@ -102,8 +102,7 @@ function Form() {
           id="resume-modal-description"
           className="resume-modal-description"
         >
-          Send me a message and receive my resume as a PDF attachment
-          by email.
+          Send me a message and download my resume. I will get back to you as soon as possible.
         </p>
 
         <form
