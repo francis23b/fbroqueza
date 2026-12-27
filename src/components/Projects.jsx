@@ -15,7 +15,7 @@ const projects = [
         name: 'Hushtec',
         description: 'Hushtec designs noise control systems for construction, industrial, and infrastructure projects, offering acoustic barriers, noise walls, and custom solutions tailored to each project’s requirements.',
         image: hushtec,
-        link: 'https://www.hushtecsolutions.com/'
+        link: 'https://www.hushtec.com/'
     },
     {
         name: 'CPL Group',
