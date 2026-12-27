@@ -4,8 +4,8 @@ import spotify from '../assets/image/beyond-coding/spotify.png'
 import running from '../assets/image/beyond-coding/running.png'
 import youtube from '../assets/image/beyond-coding/you-tube.png'
 import basketball from '../assets/image/beyond-coding/basketball.png'
-import netflix from '../assets/image/beyond-coding/netflix.png'
-import guitar from '../assets/image/beyond-coding/guitar.png'
+import movies from '../assets/image/beyond-coding/movies.png'
+import music from '../assets/image/beyond-coding/guitar.png'
 import bike from '../assets/image/beyond-coding/bike.png'
 import disney from '../assets/image/beyond-coding/disney.png'
 
@@ -14,8 +14,8 @@ const hobbies = [
     {name: 'Running', icon: running},
     {name: 'Youtube', icon: youtube},
     {name: 'Basketball', icon: basketball},
-    {name: 'Netflix', icon: netflix},
-    {name: 'Playing Guitar', icon: guitar},
+    {name: 'Movies', icon: movies},
+    {name: 'Music', icon: music},
     {name: 'Disney+', icon: disney},
     {name: 'Cycling', icon: bike},
 ]
