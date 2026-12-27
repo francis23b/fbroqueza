@@ -7,7 +7,7 @@ import basketball from '../assets/image/beyond-coding/basketball.png'
 import movies from '../assets/image/beyond-coding/movies.png'
 import music from '../assets/image/beyond-coding/music.png'
 import bike from '../assets/image/beyond-coding/bike.png'
-import disney from '../assets/image/beyond-coding/disney.png'
+// import disney from '../assets/image/beyond-coding/disney.png'
 
 const hobbies = [
     // {name: 'Spotify', icon: spotify},
@@ -16,7 +16,7 @@ const hobbies = [
     {name: 'Basketball', icon: basketball},
     {name: 'Movies', icon: movies},
     {name: 'Music', icon: music},
-    {name: 'Disney+', icon: disney},
+    // {name: 'Disney+', icon: disney},
     {name: 'Cycling', icon: bike},
 ]
 
