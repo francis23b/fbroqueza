@@ -1,6 +1,6 @@
 import '../components/Projects.css'
 
-import hushtec from '../assets/image/projects/hushtec.jpg'
+import hushtec from '../assets/image/projects/hushtec.com.jpg'
 import cpl from '../assets/image/projects/cpl.jpg'
 import exemplar from '../assets/image/projects/exemplar.jpg'
 import maricars from '../assets/image/projects/maricars.jpg'
