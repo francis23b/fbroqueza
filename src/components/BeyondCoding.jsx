@@ -1,16 +1,16 @@
 import './BeyondCoding.css'
 
-import spotify from '../assets/image/beyond-coding/spotify.png'
+// import spotify from '../assets/image/beyond-coding/spotify.png'
 import running from '../assets/image/beyond-coding/running.png'
 import youtube from '../assets/image/beyond-coding/you-tube.png'
 import basketball from '../assets/image/beyond-coding/basketball.png'
 import movies from '../assets/image/beyond-coding/movies.png'
-import music from '../assets/image/beyond-coding/guitar.png'
+import music from '../assets/image/beyond-coding/music.png'
 import bike from '../assets/image/beyond-coding/bike.png'
 import disney from '../assets/image/beyond-coding/disney.png'
 
 const hobbies = [
-    {name: 'Spotify', icon: spotify},
+    // {name: 'Spotify', icon: spotify},
     {name: 'Running', icon: running},
     {name: 'Youtube', icon: youtube},
     {name: 'Basketball', icon: basketball},
